@@ -1,4 +1,6 @@
 # vue-pushpin
+
+bash grab.sh  # fetch runtime deps
 ## 基于vue2.0的图钉组件
 # params
 ## @prop position 停靠的位置 JSON 默认：{top: 0, left: 0}
